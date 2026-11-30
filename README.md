@@ -144,7 +144,6 @@ Programmirlemäge 13 ýaşymda başladym, häzir 18 ýaşymda. Bilýän zatlarym
 ### Üstünlikler
 
 - 🥇 Mekdepde döredilen AI taslama bilen **Türkmenistan boýunça 1-nji orun**.
-- Taslama ýaryşyna ilkinji gezek gatnaşdym.
 
 ### Işleýiş ýörelgem
 
@@ -158,7 +157,7 @@ Programmirlemäge 13 ýaşymda başladym, häzir 18 ýaşymda. Bilýän zatlarym
 
 ### Gyzyklanmalarym
 
-Psihologiýa.
+Psihologiýa. Chess.
 
 ---
 
