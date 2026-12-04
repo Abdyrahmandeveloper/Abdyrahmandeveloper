@@ -1,15 +1,10 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Abdyrahman%20D%C3%B6wletguly%C3%BDew&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=AI%20%26%20Data%20Engineer%20%C2%B7%20Mobile%20Developer&descAlignY=60&descSize=18" alt="Abdyrahman Döwletgulyýew" width="100%"/>
+# Abdyrahman Döwletgulyýew
 
 **Turning real-world problems into working software, from raw data to mobile apps.**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](#)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](#)
-[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](#)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
+Python · Flutter · FastAPI · Playwright · Linux
 
 [🇬🇧 English](#-english) &nbsp;·&nbsp; [🇹🇲 Türkmençe](#-türkmençe) &nbsp;·&nbsp; [📬 Contact](#-contact--habarlaşmak)
 
@@ -23,7 +18,7 @@
 
 I'm an AI and data engineer and mobile developer based in **Ashgabat, Turkmenistan**. I study at **Oguz Han University** and work in the university's IT laboratory.
 
-I started programming at 13 and I'm now 18. Everything I know, I learned on my own through books, YouTube and building real things. My approach is simple: **find the real problem first, then solve it with code.**
+I started programming at 13 and I'm now 18. Everything I know, I learned on my own through books, YouTube and building real things. My approach is simple: **find the real problem first, then solve it with software.**
 
 🥇 **1st place in Turkmenistan** with an AI project I built in school: a Turkmen-language chatbot.
 
@@ -109,7 +104,7 @@ Psychology.
 
 Men **Aşgabatda** ýaşaýan **emeli aň we maglumat (data) inženeri**, şeýle hem **mobil programma döredijisi**. **Oguz han uniwersitetinde** okaýaryn we uniwersitetiň IT laboratoriýasynda işleýärin.
 
-Programmirlemäge 13 ýaşymda başladym, häzir 18 ýaşymda. Bilýän zatlarymyň hemmesini kitaplardan, YouTube-dan we hakyky taslamalar döredip, özbaşdak öwrendim. Meniň ýörelgäm ýönekeý: **ilki hakyky meseläni tapmak, soňra ony kod bilen çözmek.**
+Programmirlemäge 13 ýaşymda başladym, häzir 18 ýaşymda. Bilýän zatlarymyň hemmesini kitaplardan, YouTube-dan we hakyky taslamalar döredip, özbaşdak öwrendim. Meniň ýörelgäm ýönekeý: **ilki hakyky meseläni tap, soňra ony programma bilen çöz.**
 
 🥇 Mekdepde döreden emeli aň taslamam bilen **Türkmenistan boýunça 1-nji orun** eýeledim: türkmen dilindäki çatbot.
 
@@ -147,7 +142,7 @@ Programmirlemäge 13 ýaşymda başladym, häzir 18 ýaşymda. Bilýän zatlarym
 
 ### Işleýiş ýörelgem
 
-> *Ilki bilen hakyky meseläni tapýaryn we ony programma üsti bilen çözýärin. Köplenç mobil tarapa üns berýärin, ýöne bir ugra bagly bolup galmaýaryn. Meseläni haýsy tehnologiýa ýa-da gural iň gowy çözýän bolsa, şonuň üstünde kod ýazyp işleýärin.*
+> *Ilki bilen hakyky meseläni tapýaryn we ony programma üsti bilen çözýärin. Köplenç mobil tarapa üns berýärin, ýöne bir ugra bagly bolup galmaýaryn. Meseläni haýsy tehnologiýa iň gowy çözse, şol tehnologiýada kod ýazýaryn.*
 
 ### Maksatlarym
 
@@ -182,7 +177,5 @@ I'm open to **job opportunities and collaboration**.<br>
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdyrahmandevoloper@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-nothingskun-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-Abdyrahmandeveloper-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdyrahmandeveloper)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt=""/>
 
 </div>
