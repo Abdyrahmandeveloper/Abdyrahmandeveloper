@@ -1,0 +1,66 @@
+# Abdyrahman Döwletgulyýew — GitHub Profile
+> AI and data engineer, mobile developer. Based in Ashgabat, Turkmenistan.
+> Python · Flutter · FastAPI · Playwright · Linux. Self-taught, started coding at 13.
+
+## Summary
+Abdyrahman Döwletgulyýew is an AI and data engineer and mobile developer from
+Ashgabat, Turkmenistan. He studies at Oguz Han University and works in the
+university's IT laboratory. He started programming at 13 and is now 18, learning
+everything on his own through books, YouTube and real projects. His approach:
+find the real problem first, then solve it with software. He won 1st place in
+Turkmenistan with an AI chatbot built in school. Open to job opportunities and
+collaboration.
+
+## About
+- Location: Ashgabat, Turkmenistan
+- Education: Oguz Han University (IT laboratory)
+- Started coding: age 13; now 18
+- Self-taught via books, YouTube, real projects
+- Award: 1st place in Turkmenistan for a Turkmen-language AI chatbot (school project)
+
+## What I Do
+- AI & Data Engineering: collecting, cleaning and preparing large datasets for AI/LLM projects; professional web scraping and data pipelines.
+- Automation: Python scripts, bots, browser automation with Playwright.
+- Mobile Development: cross-platform apps with Flutter.
+- Backend: FastAPI services and APIs connecting data, AI and apps.
+
+## Tech Stack
+- Languages: Python, Dart, JavaScript, HTML, CSS
+- Frameworks & Tools: Flutter, FastAPI, Playwright
+- Database: SQLite
+- Server & DevOps: Linux (Mint/Ubuntu), Nginx, self-hosted home server with custom domain
+- Focus: AI, data engineering, automation
+
+## Featured Projects
+- Turkmen LLM: Turkmen-language AI model, developed with a team. In progress, private.
+- Turkmen AI Chatbot: first major project, built in school; chatbot working in Turkmen via API. Award-winning (1st place Turkmenistan).
+- My Reels: swipe-to-watch video player for on-device videos with a TikTok/Instagram-style experience (like, dislike, share, random/newest/oldest ordering). Completed, open source.
+- Namaz Wagty: prayer times app for his city with a Qibla compass and religious Q&A. Completed.
+- Kursdaşlar: classmates app for university students (group chats, notifications, class themes). Ready, not yet released.
+
+## Achievements
+- 1st place in Turkmenistan for an AI project built during school.
+- Participated in a project competition for the first time.
+
+## Working Principle
+Find the real problem first, then solve it with software. Focuses mostly on mobile
+but not tied to one technology: whichever tool solves the problem best.
+
+## Goals
+- Next 1-2 years: join a company and grow into a strong professional.
+- Release finished apps for real users.
+- Complete Turkmen LLM into a project to be proud of.
+
+## Interests
+Psychology, chess.
+
+## Contact
+- Email: abdyrahmandevoloper@gmail.com
+- Instagram: @nothingskun
+- GitHub: https://github.com/Abdyrahmandeveloper
+
+## Keywords
+Abdyrahman Döwletgulyýew, AI engineer, data engineer, mobile developer, Flutter,
+Dart, FastAPI, Playwright, Python, Turkmenistan, Ashgabat, Oguz Han University,
+web scraping, automation, LLM, Turkmen language, open source, self-taught,
+Namaz Wagty, My Reels, Kursdaşlar
